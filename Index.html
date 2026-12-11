@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <h1>Brain Quiz</h1>
+
+        <!-- Start Section -->
+        <div class="start-section">
+            <h2>Welcome to Brain Quiz!</h2>
+            <p>Test your knowledge with simple questions.</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="quiz-section">
+
+            <div class="quiz-header">
+                <p id="question-number">Question 1</p>
+                <p id="score">Score: 0</p>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="answer-buttons">
+                <button class="answer-btn">Option A</button>
+                <button class="answer-btn">Option B</button>
+                <button class="answer-btn">Option C</button>
+                <button class="answer-btn">Option D</button>
+            </div>
+
+            <button id="next-btn">Next Question</button>
+
+        </div>
+
+        <!-- Result Section -->
+        <div class="result-section">
+            <h2>Quiz Completed!</h2>
+            <p id="final-score">Your Score: 0</p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
