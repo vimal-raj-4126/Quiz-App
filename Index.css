@@ -147,4 +147,7 @@ button:hover {
 .result-section {
     display: none;
 }
-
+#next-btn {
+    display: none;
+    width: 100%;
+}
